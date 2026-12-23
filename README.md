@@ -330,6 +330,7 @@ A list of interesting software built in Odin. It's not open-source, but it can s
 | [Solar Storm](https://odin-lang.org/showcase/solar_storm) | Sci-fi artillery game with local multiplayer (NOTE: the source code is available if you buy the game on [itch.io](https://jakubtomsu.itch.io/solar-storm)) | Gamedev, GPU, Physics, 2D
 | [CAT & ONION](https://odin-lang.org/showcase/cat_and_onion/) | A whimsical adventure game about a cat (NOTE: the source code is available if you buy the game on [itch.io](https://zylinski.itch.io/cat-and-onion)) | Gamedev, 2D
 | [entry00](https://smilex.itch.io/odin-entry00) | A simple 2d game made in 8 hours | Gamedev, 2D
+| [Archivist](https://archivist.over-yonder.tech) | A launcher for discovering classic video games and playing your own copies on Windows and Linux. The free version works offline | Emulation, GPU, Vulkan
 
 # Editor Support
 | Name                                                    | Description                                     | License
